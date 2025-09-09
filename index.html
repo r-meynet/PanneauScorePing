@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Affichage score rencontre🏓</title>
+        <link rel="stylesheet" href="./style/style.css" />
+        <link rel="shortcut icon" href="./asset/Logo_Sauterelle.png" type="image/x-icon" />
+        <!--START Google font League Spartan-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+            rel="stylesheet" />
+        <!--END Google font League Spartan-->
+    </head>
+    <body>
+        <h1>Configuration du tableau d'affichage</h1>
+        <div class="btn-container">
+            <button id="btn-display">Lancer l'affichage</button>
+        </div>
+        <div class="settings">
+            <fieldset>
+                <legend>Saulx</legend>
+                <div class="img-container">
+                    <img src="./asset/Logo_Sauterelle.png" alt="Logo club de la Sauterelle" />
+                </div>
+                <div class="settings-container">
+                    <button id="btn-saulx-plus">+</button>
+                    <button id="btn-saulx-minus">-</button>
+                </div>
+                <div class="compteur" id="compteur-saulx">0</div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Visiteurs</legend>
+                <div class="img-container" id="img-container-visitor">
+                    <img src="" alt="Logo club visiteur" id="img-visitor" />
+                    <input type="file" accept="image/*" id="img-input" />
+                </div>
+                <div class="settings-container">
+                    <button id="btn-visitor-plus">+</button>
+                    <button id="btn-visitor-minus">-</button>
+                </div>
+                <div class="compteur" id="compteur-visitor">0</div>
+            </fieldset>
+        </div>
+        <script src="./script/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,118 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* RESET */
+
+/* GLOBAL */
+body {
+    background-color: #222222;
+    color: white;
+    font-family: "League Spartan", sans-serif;
+}
+/* GLOBAL */
+
+h1 {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+/* CONTENEUR GLOBAL */
+.settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+    gap: 30px;
+    margin: 20px 40px;
+    height: 450px;
+}
+/* CONTENEUR GLOBAL */
+
+legend {
+    margin-left: 16px;
+    font-size: 1.5rem;
+}
+
+/* CONTENEUR */
+fieldset {
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: repeat(1fr, 4);
+    gap: 20px;
+    justify-content: center;
+}
+/* CONTENEUR */
+
+/* IMAGE */
+.img-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    flex-wrap: wrap;
+    margin: 30px 10px;
+}
+
+img {
+    align-content: center;
+    width: auto;
+    height: 200px;
+    margin: 10px;
+}
+
+#img-container-visitor {
+    display: grid;
+}
+/* IMAGE */
+
+/* BOUTONS */
+.settings-container {
+    display: flex;
+    justify-content: space-around;
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+button {
+    width: 75px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: #fe6300;
+    font-size: 2rem;
+}
+
+button:hover {
+    background-color: #9f3d00;
+    cursor: pointer;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 40px;
+}
+
+#btn-display {
+    width: auto;
+    font-size: 1rem;
+    padding: 10px;
+}
+/* BOUTONS */
+
+/* SCORES */
+.compteur {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    text-align: center;
+    font-size: 4rem;
+    margin: 20px 40px;
+}
+/* SCORES */
