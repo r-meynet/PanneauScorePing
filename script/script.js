@@ -1,11 +1,16 @@
+// Création du canal de communication
+const channel = new BroadcastChannel("scoreboard");
+
 // Récupération de l'image visiteur
 const imgInput = document.getElementById("img-input");
 const imgVisitor = document.getElementById("img-visitor");
 
-imgInput.addEventListener("change", function () {
-    const file = this.files[0];
+imgInput.addEventListener("change", () => {
+    const file = imgInput.files[0];
     if (file) {
-        imgVisitor.src = URL.createObjectURL(file);
+        const imageURL = URL.createObjectURL(file);
+        imgVisitor.src = imageURL;
+        channel.postMessage({ action: "addImage", file: file });
     }
 });
 
@@ -23,10 +28,12 @@ const compteurSaulx = document.getElementById("compteur-saulx");
 
 btnSaulxPlus.addEventListener("click", () => {
     compteurSaulx.innerHTML++;
+    channel.postMessage({ action:"plusSaulx"});
 });
 
 btnSaulxMinus.addEventListener("click", () => {
     compteurSaulx.innerHTML--;
+    channel.postMessage({ action:"minusSaulx"});
 });
 
 // Modification du compteur visiteur
@@ -36,8 +43,10 @@ const compteurVisitor = document.getElementById("compteur-visitor");
 
 btnVisitorPlus.addEventListener("click", () => {
     compteurVisitor.innerHTML++;
+    channel.postMessage({ action:"plusVisitor"});
 });
 
 btnVisitorMinus.addEventListener("click", () => {
     compteurVisitor.innerHTML--;
+    channel.postMessage({ action:"minusVisitor"});
 });
