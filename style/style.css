@@ -1,25 +1,32 @@
-/* RESET */
+/* START RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-/* RESET */
+/* END RESET */
 
-/* GLOBAL */
+/* START GLOBAL */
 body {
     background-color: #222222;
     color: white;
     font-family: "League Spartan", sans-serif;
 }
-/* GLOBAL */
+/* END GLOBAL */
 
-h1 {
-    text-align: center;
-    margin-top: 1.5rem;
+legend {
+    margin-left: 16px;
+    font-size: 1.5rem;
 }
 
-/* CONTENEUR GLOBAL */
+header {
+    text-align: center;
+    border-bottom: solid 2px #fe6300;
+    background-color: #333333;
+    padding-top: 20px;
+}
+
+/* START CONTENEUR GLOBAL */
 .settings {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -28,14 +35,9 @@ h1 {
     margin: 20px 40px;
     height: 450px;
 }
-/* CONTENEUR GLOBAL */
+/* END CONTENEUR GLOBAL */
 
-legend {
-    margin-left: 16px;
-    font-size: 1.5rem;
-}
-
-/* CONTENEUR */
+/* START CONTENEUR */
 fieldset {
     border-radius: 10px;
     display: grid;
@@ -44,9 +46,9 @@ fieldset {
     gap: 20px;
     justify-content: center;
 }
-/* CONTENEUR */
+/* END CONTENEUR */
 
-/* IMAGE */
+/* START IMAGE */
 .img-container {
     width: 100%;
     display: flex;
@@ -70,9 +72,9 @@ img {
 #img-container-visitor {
     display: grid;
 }
-/* IMAGE */
+/* END IMAGE */
 
-/* BOUTONS */
+/* START BOUTONS */
 .settings-container {
     display: flex;
     justify-content: space-around;
@@ -105,9 +107,9 @@ button:hover {
     font-size: 1rem;
     padding: 10px;
 }
-/* BOUTONS */
+/* END BOUTONS */
 
-/* SCORES */
+/* START SCORES */
 .compteur {
     grid-column: 2 / 3;
     grid-row: 4 / 5;
@@ -115,4 +117,4 @@ button:hover {
     font-size: 4rem;
     margin: 20px 40px;
 }
-/* SCORES */
+/* END SCORES */

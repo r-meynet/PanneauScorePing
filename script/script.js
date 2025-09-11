@@ -16,7 +16,7 @@ btnDisplay.addEventListener("click", () => {
     window.open("destination.html", "_blank", `width=${screen.width}, height=${screen.height}`);
 });
 
-// Gestion de la modification des compteurs
+// Modification du compteur de saulx
 const btnSaulxPlus = document.getElementById("btn-saulx-plus");
 const btnSaulxMinus = document.getElementById("btn-saulx-minus");
 const compteurSaulx = document.getElementById("compteur-saulx");
@@ -27,4 +27,17 @@ btnSaulxPlus.addEventListener("click", () => {
 
 btnSaulxMinus.addEventListener("click", () => {
     compteurSaulx.innerHTML--;
+});
+
+// Modification du compteur visiteur
+const btnVisitorPlus = document.getElementById("btn-visitor-plus");
+const btnVisitorMinus = document.getElementById("btn-visitor-minus");
+const compteurVisitor = document.getElementById("compteur-visitor");
+
+btnVisitorPlus.addEventListener("click", () => {
+    compteurVisitor.innerHTML++;
+});
+
+btnVisitorMinus.addEventListener("click", () => {
+    compteurVisitor.innerHTML--;
 });
