@@ -9,6 +9,13 @@ imgInput.addEventListener("change", function () {
     }
 });
 
+// Ouverture de la fenêtre de destination
+const btnDisplay = document.getElementById("btn-display");
+
+btnDisplay.addEventListener("click", () => {
+    window.open("destination.html", "_blank", `width=${screen.width}, height=${screen.height}`);
+});
+
 // Gestion de la modification des compteurs
 const btnSaulxPlus = document.getElementById("btn-saulx-plus");
 const btnSaulxMinus = document.getElementById("btn-saulx-minus");

@@ -1,0 +1,35 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* RESET */
+
+/* GLOBAL */
+body {
+    background-color: #222222;
+    color: white;
+    font-family: "League Spartan", sans-serif;
+}
+/* GLOBAL */
+
+/* LOGOS */
+.logo-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 40px 0px;
+}
+
+img {
+    width: 150px;
+}
+
+.score-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 500px;
+    padding: 20px;
+}
